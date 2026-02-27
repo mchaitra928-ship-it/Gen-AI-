@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Generate Curriculum</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="main-bg">
+
+<div class="card">
+<h2>Generate Curriculum</h2>
+
+<form id="form">
+<input id="skill" placeholder="Skill" required>
+<input id="level" placeholder="Level">
+<input id="semesters" type="number" placeholder="Semesters">
+<input id="weekly_hours" type="number" placeholder="Weekly Hours">
+<input id="industry" placeholder="Industry">
+
+<button type="submit">Generate</button>
+</form>
+
+</div>
+
+<script src="/static/script.js"></script>
+<body>
+
+<nav class="navbar">
+    <img src="{{ url_for('static', filename='logo.png') }}" height="40">
+    <h2>GenAI Curriculum Generator</h2>
+</nav>
+</body>
+</html>

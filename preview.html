@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Preview - Curriculum Generator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="main-bg">
+
+<div class="card">
+<h2>Curriculum Preview</h2>
+<pre style="white-space: pre-wrap;">{{ curriculum.content }}</pre>
+
+<br>
+<a href="/download/{{ curriculum.id }}">
+<button>Download PDF</button>
+</a>
+</div>
+<nav class="navbar">
+    <img src="{{ url_for('static', filename='logo.png') }}" height="40">
+    <h2>GenAI Curriculum Generator</h2>
+</nav>
+
+</body>
+</html>

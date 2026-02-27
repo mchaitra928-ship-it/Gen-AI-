@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>Create Account</h2>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username">
+        <input type="password" name="password" placeholder="Password">
+        <button type="submit">Register</button>
+    </form>
+
+    <button class="social-btn">Continue with Google</button>
+    <button class="social-btn">Continue with Microsoft</button>
+
+    <p style="margin-top:15px;">
+        Already have account? <a href="/login" style="color:#00f2fe;">Login</a>
+    </p>
+</div>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GenAI Curriculum Generator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>🚀 GenAI Curriculum Generator</h1>
+
+<form id="form" class="card">
+<input id="skill" placeholder="Skill (AI, Web Dev...)" required>
+<input id="level" placeholder="Level (Beginner/Advanced)">
+<input id="semesters" type="number" placeholder="Number of Semesters">
+<input id="weekly_hours" type="number" placeholder="Weekly Hours">
+<input id="industry" placeholder="Industry Focus">
+
+<button type="submit">Generate Curriculum</button>
+</form>
+
+<div id="result"></div>
+
+<button id="download" style="display:none;">
+Download PDF
+</button>
+
+</div>
+
+<script src="/static/script.js"></script>
+<nav class="navbar">
+    <img src="{{ url_for('static', filename='logo.png') }}" height="40">
+    <h2>GenAI Curriculum Generator</h2>
+</nav>
+</body>
+</html>
